@@ -1,7 +1,19 @@
 {
-  "checked_at": "2026-12-09T20:44:05+00:00",
+  "checked_at": "2026-12-10T22:29:06+00:00",
   "game": "Heroes of Might and Magic III Complete",
   "offers": [
+    {
+      "store": "Epic",
+      "url": "https://store.epicgames.com/en-US/p/might-and-magic-heroes-3",
+      "currency": "USD",
+      "current_price": 2.49,
+      "original_price": 9.99,
+      "discount_percent": 75,
+      "sale_end": "2027-01-07T16:00:00.000Z",
+      "availability": "ok",
+      "notes": "Parsed from Epic GraphQL store data.",
+      "savings": 7.5
+    },
     {
       "store": "GOG",
       "url": "https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition",
@@ -25,18 +37,6 @@
       "availability": "ok",
       "notes": "Parsed from the visible product pricing block.",
       "savings": 8.0
-    },
-    {
-      "store": "Epic",
-      "url": "https://store.epicgames.com/en-US/p/might-and-magic-heroes-3",
-      "currency": "USD",
-      "current_price": 9.99,
-      "original_price": 9.99,
-      "discount_percent": 0,
-      "sale_end": null,
-      "availability": "ok",
-      "notes": "Parsed from Epic GraphQL store data.",
-      "savings": 0.0
     },
     {
       "store": "Xbox",
